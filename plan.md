@@ -30,4 +30,4 @@ Completed locally. Adapt the Cell Organelles player, matching, image choice, pre
 
 ## 4. Review and publication
 
-The local review build passed the checks in [handoff.md](handoff.md). Show the video to the instructor and await approval. Then publish the requested GitHub repository, connect one separate Netlify site serving `app`, and verify its final URL, media seeking, captions and activities. Recheck the public distribution status of the supplied course images with the instructor. Record any revisions and live checks here.
+The local review build passed the checks in [handoff.md](handoff.md). The instructor reviewed the video and authorized GitHub and Netlify publication on December 15, 2026. The standalone [Chapter 5 site](https://dr-garcia-tissues.netlify.app/) uses the app directory. Record live checks in the handoff.

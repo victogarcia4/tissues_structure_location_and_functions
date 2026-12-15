@@ -4,12 +4,12 @@ Prepared December 15, 2026 for Dr. Victor Garcia Martinez, MSN-FNP, RN, Associat
 
 ## Current state
 
-The local review build is complete. The instructor wants to review the video before publication. No remote push, Netlify upload, site creation or public URL has been made for this build. The local main branch has origin [victogarcia4/tissues_structure_location_and_functions](https://github.com/victogarcia4/tissues_structure_location_and_functions). The remote reported no refs at setup. Check again before the first push. There is no dependency on the CH03 or CH04 websites.
+The instructor reviewed the video and approved publication on December 15, 2026. The [standalone Netlify lesson](https://dr-garcia-tissues.netlify.app/) uses [victogarcia4/tissues_structure_location_and_functions](https://github.com/victogarcia4/tissues_structure_location_and_functions) on main. There is no dependency on the CH03 or CH04 websites.
 
 - `Video/Tissues.mp4` is the 1920 × 1080 master with selectable English text, AAC audio and 12 chapters plus credits. It is 131,180,527 bytes. The VTT and descriptive text companion are in the same folder.
 - `app/index.html` is the static lesson. The web film at `app/media/tissues.mp4` is 1280 × 720, 49,874,677 bytes. Both films contain 6,954 frames at 24 fps, approximately 4 minutes 50 seconds.
 - `tissues-netlify.zip` contains the contents of app at the archive root. The full HD master, ZIP, weights, raw lecture sources, original photos, earlier templates and intermediate renders stay outside Git. The original three CH04 template files are preserved locally under `production/cache/ch04`.
-- Netlify configuration is in `netlify.toml`. After instructor approval, use a new site connected to the requested repository, production branch main, publish directory app, no build command. Suggested site name is `dr-garcia-tissues`, subject to availability. Confirm the final URL before sharing. Verify MP4 byte ranges, VTT type and playback on the live site.
+- Netlify configuration is in `netlify.toml`. The dedicated site is dr-garcia-tissues. The publish directory is app, with no build command.
 
 ## Instructional and source notes
 
@@ -45,7 +45,7 @@ Edit narration and prompts in `production/script.py`. The American English voice
 - PyAV decoded all frames and audio from both MP4s, verified dimensions, chapter count, subtitle presence in the master and audio length. The 74 WebVTT cues match the text of 38 synthesized passages. Inspected representative frames for each section, the closing credits and excerpts of the narration.
 - Chrome via Playwright passed all 12 chapter seeks, playback, speed, captions, transcript seek, still-frame listening, shortcut settings and direct file playback with 38 fallback cues. All 19 atlas images opened and the video link was tested. Four case recordings played. Completed the eight-image round, 19 function matches and ten quiz items, including retry, first-attempt scoring and resets.
 - All five activity panels fit at 320, 390, 768, 1024, 1366 and 1440 CSS pixels with default settings and 200% text with extended spacing and high contrast. Verified Alt+A, preference persistence, reset, operating-system reduced motion and storage unavailable. No page exceptions or HTTP errors in the completed local test.
-- Faculty review, full human narration and caption review, assistive technology, physical devices, other browsers and live hosting checks remain open. Automated testing does not establish accessibility certification or institutional approval.
+- Full human narration and caption review, assistive technology, physical devices and other browsers remain open. Automated testing does not establish accessibility certification or institutional approval.
 
 ## SHA-256
 
