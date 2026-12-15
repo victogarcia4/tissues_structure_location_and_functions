@@ -1,0 +1,12 @@
+/05 Tissue/
+/*.md
+!/README.md
+!/handoff.md
+!/plan.md
+/*.ppt*
+/production/cache/
+/Video/
+*.zip
+__pycache__/
+.netlify/
+.ruff_cache/
