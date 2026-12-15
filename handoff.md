@@ -47,6 +47,12 @@ Edit narration and prompts in `production/script.py`. The American English voice
 - All five activity panels fit at 320, 390, 768, 1024, 1366 and 1440 CSS pixels with default settings and 200% text with extended spacing and high contrast. Verified Alt+A, preference persistence, reset, operating-system reduced motion and storage unavailable. No page exceptions or HTTP errors in the completed local test.
 - Full human narration and caption review, assistive technology, physical devices and other browsers remain open. Automated testing does not establish accessibility certification or institutional approval.
 
+## Production verification, December 15, 2026
+
+Netlify published GitHub commit 998bc0e from main at [dr-garcia-tissues.netlify.app](https://dr-garcia-tissues.netlify.app/). All 49 public files matched the Git blobs. The web MP4 returned HTTP 206 for an interior byte range and the captions returned text/vtt. The approved video and exercises are unchanged.
+
+Chrome tests on the public URL passed all 12 chapter seeks, playback and speed changes, 74 captions, transcript navigation, still-frame mode, keyboard shortcuts, 19 atlas images, chapter review, four case recordings and complete rounds of all three scored exercises. Reflow, saved preferences, reset, reduced motion and blocked storage checks also passed. Human and device reviews listed above remain separate.
+
 ## SHA-256
 
 ~~~text
