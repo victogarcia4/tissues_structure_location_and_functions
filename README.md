@@ -15,9 +15,19 @@ A 4 minute 50 second English histology lesson for BIOL 2401, Chapter 5. Follow a
 
 Identify eight slides per round, match 19 functions, explore the atlas, make predictions in four narrated cases and answer ten practice questions. Each scored exercise allows retries and records first attempts in memory. There are no accounts, analytics or grade submissions.
 
-## Release status
+## Published lesson · December 15, 2026
 
-The instructor approved the video for publication on December 15, 2026. [GitHub repository](https://github.com/victogarcia4/tissues_structure_location_and_functions) · [Netlify lesson](https://dr-garcia-tissues.netlify.app/). The [plan](plan.md) maps each scene to an objective. The [handoff](handoff.md) covers sources, rebuilding, testing and release.
+[Netlify lesson](https://dr-garcia-tissues.netlify.app/) · [GitHub repository](https://github.com/victogarcia4/tissues_structure_location_and_functions)
+
+The instructor approved the video for publication. Netlify deploys the `app` directory from `main` without a build command. Production checks passed for the 12 chapters, 74 caption cues, 19 atlas slides and all five activities. The web video supports seeking.
+
+## Course reading
+
+OpenStax, [*Anatomy and Physiology 2e*, Chapter 4, The Tissue Level of Organization](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-introduction). The course covers this topic in BIOL 2401 Chapter 5.
+
+## Reuse for future chapters
+
+Use the [production plan](plan.md) to map scenes to objectives and the [handoff](handoff.md) for export settings, testing and deployment. Give each new lesson its own repository and Netlify site.
 
 Created by Dr. Victor Garcia Martinez, MSN-FNP, RN<br>
 Associate Professor<br>

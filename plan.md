@@ -1,8 +1,12 @@
 # BIOL 2401 Chapter 5 production plan
 
+Published December 15, 2026 · [Netlify lesson](https://dr-garcia-tissues.netlify.app/) · [GitHub repository](https://github.com/victogarcia4/tissues_structure_location_and_functions)
+
 ## 1. Story and learning objectives
 
-Use the four supplied tissue overviews as background, the course outline for terminology and the Hole’s slides for structural examples. The new script follows a bite of toast. Learners first see four tissues together, compare specialized examples, then return to the intestinal wall to explain their roles.
+Course reading from OpenStax, [*Anatomy and Physiology 2e*, Chapter 4, The Tissue Level of Organization](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-introduction).
+
+The script follows a bite of toast. Learners first see four tissues together, compare specialized examples, then return to the intestinal wall to explain their roles.
 
 | Start | Section | What a learner should be able to do |
 | --- | --- | --- |
@@ -22,12 +26,20 @@ Use the four supplied tissue overviews as background, the course outline for ter
 
 ## 2. Animation and narration
 
-Completed locally. Render perspective 3D geometry with the adapted Chapter 3 ModernGL pipeline. Use an ivory background, soft contact shading, tissue colors and dark lettering. Pair ten examples with LP1 micrographs. Use timed Kokoro v1 af_heart narration and produce a 1080p master with chapters and selectable English captions, a 720p web encode, stills and a descriptive transcript.
+The 4 minute 50 second film uses perspective 3D models, an ivory background, soft shading and dark lettering. Ten scenes pair a model with a micrograph. Kokoro af_heart narrates in American English. The exports include a 1080p master with chapters and selectable captions, a 720p web video, chapter stills, 74 English caption cues and a descriptive transcript.
 
 ## 3. Practice and transfer
 
-Completed locally. Adapt the Cell Organelles player, matching, image choice, prediction and quiz patterns and the Cellular Respiration comparison workflow. Support students who prefer keyboard input or still frames. Keep Chapter 5 independent. The additional atlas examples include kidney and airway epithelia, transitional epithelium, adipose and reticular connective tissues, three cartilages and compact bone.
+The five activities include eight slides per identification round, 19 function matches, an atlas of 19 specimens, four narrated predictions and ten practice questions. Students can navigate by keyboard and listen with still frames.
 
 ## 4. Review and publication
 
-The local review build passed the checks in [handoff.md](handoff.md). The instructor reviewed the video and authorized GitHub and Netlify publication on December 15, 2026. The standalone [Chapter 5 site](https://dr-garcia-tissues.netlify.app/) uses the app directory. Record live checks in the handoff.
+The instructor approved the video on December 15, 2026. Netlify published the standalone lesson from the GitHub main branch. Chrome tests passed for all 12 chapters and five activities. The [handoff](handoff.md) records the media checks, display sizes and remaining human reviews.
+
+## 5. Checklist for the next chapter
+
+1. Confirm the course objectives and corresponding OpenStax reading. Check the course and textbook chapter numbers separately.
+2. Write a new scene map with a location, a visible feature and a functional question for each example.
+3. Time the animation and captions to the narration. Review the master with the instructor before publishing.
+4. Test the player, activities and accessibility settings locally. Use a new repository and a separate Netlify site.
+5. Check the public URL, video seeking, captions and scoring. Record the final URLs and results in all three project documents.

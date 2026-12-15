@@ -11,14 +11,16 @@ The instructor reviewed the video and approved publication on December 15, 2026.
 - `tissues-netlify.zip` contains the contents of app at the archive root. The full HD master, ZIP, weights, raw lecture sources, original photos, earlier templates and intermediate renders stay outside Git. The original three CH04 template files are preserved locally under `production/cache/ch04`.
 - Netlify configuration is in `netlify.toml`. The dedicated site is dr-garcia-tissues. The publish directory is app, with no build command.
 
-## Instructional and source notes
+## Course reading
 
-The lesson emphasizes recognizing structure, predicting function and identifying locations. It is a selective overview. The source chapter also covers membranes, gland classification and additional tissue subtypes in greater detail. Questions are original, ungraded practice.
+OpenStax, [*Anatomy and Physiology 2e*, Chapter 4, The Tissue Level of Organization](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-introduction). This reading corresponds to Chapter 5 in BIOL 2401.
 
-- `Tissues overview.md` supplied four scripts and visual descriptions. The new narrative and examples link the four families through digestive function.
-- `Ch 05.docx.doc.md`, sections 5.1–5.3 and 5.5–5.6, guided the junction, cell, matrix, muscle and neuron vocabulary. Hole’s Human Anatomy & Physiology, 15th edition, Chapter 5 lecture slides 2–5, 7–17, 19–22, 24–34, 37–39 and 41 guided the comparisons.
+## Teaching and production notes
+
+Students use cell arrangement and extracellular material to connect a tissue’s structure with its location and function. The questions are original, ungraded practice.
+
 - The LP1 images from `05 Tissue` are listed in [production/sources.txt](production/sources.txt). The film uses ten micrographs. The atlas uses 19 specimens from stations 17–36, omitting the classification chart at 23. The identification exercise also excludes the labeled images at 21 and 22. The image files were supplied for this project. Their public redistribution rights have not been independently confirmed.
-- The player, accessible controls, renderer and packaging adapt local CH03 Cell Organelles materials. CH04 Cellular Respiration guided the chapter plan and narrated cases. The original campus logo and portrait are from the Lone Star teaching assets. The two supplied chapter hubs were checked to identify the reference lessons.
+- The player supports keyboard navigation, still frames, timed text and adjustable reading preferences. The author portrait and campus logo are kept in `app/assets`.
 - Models are schematic. Nuclei are accentuated for visibility. Matrix fibers, intestinal layers and cell proportions are simplified. Blue pairs stand for oxygen, gold dots for nutrients or electrical activity. Signal direction, contraction and absorption are illustrative. The neuron is a general example, not a reconstruction of a specific intestinal circuit. The film illustrates major differences and uses a slow teaching timescale.
 
 ## Rebuilding on Windows
@@ -49,9 +51,13 @@ Edit narration and prompts in `production/script.py`. The American English voice
 
 ## Production verification, December 15, 2026
 
-Netlify published GitHub commit 998bc0e from main at [dr-garcia-tissues.netlify.app](https://dr-garcia-tissues.netlify.app/). All 49 public files matched the Git blobs. The web MP4 returned HTTP 206 for an interior byte range and the captions returned text/vtt. The approved video and exercises are unchanged.
+Netlify published the approved lesson from GitHub commit `998bc0e` on `main` at [dr-garcia-tissues.netlify.app](https://dr-garcia-tissues.netlify.app/). All 49 public files matched the Git blobs. The subsequent documentation commit `b6a4c18` deployed automatically, confirming the GitHub connection. The web MP4 returned HTTP 206 for an interior byte range and the captions returned text/vtt. The approved video and exercises are unchanged.
 
 Chrome tests on the public URL passed all 12 chapter seeks, playback and speed changes, 74 captions, transcript navigation, still-frame mode, keyboard shortcuts, 19 atlas images, chapter review, four case recordings and complete rounds of all three scored exercises. Reflow, saved preferences, reset, reduced motion and blocked storage checks also passed. Human and device reviews listed above remain separate.
+
+## Reusing the project
+
+Keep the Chapter 5 URLs above as examples. Start each new chapter with its own Git repository and Netlify project. Leave the old `.git` and `.netlify` directories behind. Update the lesson title, storage keys, preview port, asset names, scene timings and expected counts in `production/verify.py`. Publish only `app` and verify the production URL before sharing it.
 
 ## SHA-256
 
